@@ -1,4 +1,7 @@
 Flask==2.3.3
+imghdr
+python-3.10.12
+python-3.11.8
 Flask-SocketIO==5.3.6
 python-socketio==5.8.0
 telethon==1.28.5
